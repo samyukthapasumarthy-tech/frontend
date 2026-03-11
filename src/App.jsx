@@ -19,7 +19,7 @@ function App() {
 
   return (
     <div>
-      <h3 style={{textAlign: 'center', color: 'blue'}}>Demo App</h3>
+      <h3 style={{textAlign: 'center', color: 'blue'}}>Demo App with API</h3>
 
       <HashRouter>
       {isAdmin && <NavBar/>}
